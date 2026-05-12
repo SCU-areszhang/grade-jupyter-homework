@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+worker_input.jsonl
+worker_output.jsonl
+teacher_output.jsonl
+grading_report.xlsx
+*.bak
+
